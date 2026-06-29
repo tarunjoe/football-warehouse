@@ -14,7 +14,7 @@ import streamlit as st
 # ─── Path to the curated warehouse ──────────────────────────────────────────
 # Adjust if your file lives elsewhere. Streamlit run from the repo root will
 # resolve this relative to that root.
-DB_PATH = Path(__file__).resolve().parent.parent.parent / "data" / "staging" / "warehouse_v4_curated.duckdb"
+DB_PATH = Path(__file__).resolve().parent.parent / "warehouse_v4_curated.duckdb"
 
 
 @st.cache_resource
